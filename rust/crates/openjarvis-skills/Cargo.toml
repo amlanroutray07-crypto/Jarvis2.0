@@ -1,0 +1,11 @@
+[package]
+name = "jarvis2-skills"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jarvis2-core = { path = "../jarvis2-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+ed25519-dalek = { workspace = true }

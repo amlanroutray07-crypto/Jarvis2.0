@@ -1,0 +1,13 @@
+[package]
+name = "jarvis2-mcp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jarvis2-core = { path = "../jarvis2-core" }
+jarvis2-tools = { path = "../jarvis2-tools" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }
